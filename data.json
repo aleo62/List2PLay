@@ -1,0 +1,18 @@
+{'result': 
+    [
+        {
+            'type': 'video', 
+            'id': 'bpOSxM0rNPM', 
+            'title': 'Arctic Monkeys - Do I Wanna Know? (Official Video)', 
+            "publishedTime": "12 years ago", 
+            'duration': '4:26', 
+            'viewCount': {
+                'text': '1,835,309,172 views', 
+                'short': '1.8B views'}, 
+                'thumbnails': [
+                    {
+                        'url': 'https://i.ytimg.com/vi/bpOSxM0rNPM/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCbFpzqJPkbN3EBiDDx3kOn6qjGHg', 
+                        // 'width': 480, 
+                        // 'height': 270}], 
+                        // 'richThumbnail': 
+                        // {'url': 'https://i.ytimg.com/an_webp/bpOSxM0rNPM/mqdefault_6s.webp?du=3000&sqp=CLPk9soG&rs=AOn4CLDN4UkfXYe8N_FEPttG9FvMA_du9g', 'width': 320, 'height': 180}, 'descriptionSnippet': [{'text': "Arctic Monkeys - '"}, {'text': 'Do I Wanna Know', 'bold': True}, {'text': "?' from 'AM', released 2013 on Domino Recording Co. Subscribe to Arctic Monkeys on\xa0..."}], 'channel': {'name': 'Official Arctic Monkeys', 'id': 'UC-KTRBl9_6AX10-Y7IKwKdw', 'thumbnails': [{'url': 'https://yt3.ggpht.com/LwqWjGUFrrBLB45N0FdHOuOqY0i223YqVds0tkQkk8dSJccj0L2uWJjbx1kxOJY47eUqP0Gx=s88-c-k-c0x00ffffff-no-rj', 'width': 68, 'height': 68}], 'link': 'https://www.youtube.com/channel/UC-KTRBl9_6AX10-Y7IKwKdw'}, 'accessibility': {'title': 'Arctic Monkeys - Do I Wanna Know? (Official Video) 4 minutes, 26 seconds', 'duration': '4 minutes, 26 seconds'}, 'link': 'https://www.youtube.com/watch?v=bpOSxM0rNPM', 'shelfTitle': None}]}
